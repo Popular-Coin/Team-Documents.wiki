@@ -18,4 +18,7 @@ p2p模式，编程高手可以以贡献换取特定投资者的代币（PC和ETH
 
 考虑Node.JS(常见，好找范例代码，更丰富的接口？）或Python（现有技术积累，通用性好）?
 
-Reference: https://closebrace.com/tutorials/2017-03-02/creating-a-simple-restful-web-app-with-nodejs-express-and-mongodb
+Reference: 
+https://closebrace.com/tutorials/2017-03-02/creating-a-simple-restful-web-app-with-nodejs-express-and-mongodb
+
+https://stackoverflow.com/questions/7103500/learning-web-development-django-vs-node-vs-rails-vs-others
