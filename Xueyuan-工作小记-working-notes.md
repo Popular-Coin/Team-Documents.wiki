@@ -7,7 +7,7 @@
 
 **学习**
 
-初尝试nodejs，也是混合'html element' +server operator的结构，似乎不如RoR轻便。
+初尝试nodejs，也是混合'html element' +server operator的文本结构，似乎不如RoR轻便。
 
 应用应该采用docker部署，好处：安装从dockerhub pull镜像基本0时间成本。各个docker间低耦合；也提高了安全因为互相隔离了
 
